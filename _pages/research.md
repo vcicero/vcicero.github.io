@@ -18,13 +18,13 @@ author_profile: true
 
 Resource boom, export composition, concentration, and sophistication: evidence from Brazilian local economies. [PDF](/files/pdf/research/RB_JMP_Cicero_draft.pdf){: .btn--research}
 
-Donkey business: trade, resource exploitation, and crime (with [Lucas Corrêa-Dias](https://lucasccdias.github.io/)). Revisions requested (2nd round) at the *Journal of the European Economic Association* [PDF](https://osf.io/preprints/osf/qreum){: .btn--research}
+Donkey business: trade, resource exploitation, and crime (with [Lucas Corrêa-Dias](https://lucasccdias.github.io/)). Resubmitted (2nd round) to the *Journal of the European Economic Association* [PDF](https://osf.io/preprints/osf/qreum){: .btn--research}
 
 Inequality, the demonstration effect, and the income elasticity of imports: a structuralist account of the external constraint (with [Laura Heras-Recuero](https://lauraherasrec.github.io/)). Under review [PDF](https://madeusp.com.br/wp-content/uploads/2026/07/wp42-made.pdf){: .btn--research}
 
 Size matters: wealth accumulation and conflict in a Classical--Post-Keynesian framework (with Gilberto Tadeu Lima). Under review [PDF](https://ideas.repec.org/p/spa/wpaper/2026wpecon28.html){: .btn--research}
 
-Great expectations: electoral accountability after economic shocks (with [Iasmin Goes](https://www.iasmingoes.com/)). [PDF](https://osf.io/preprints/osf/kvwph_v4){: .btn--research}
+Great expectations: electoral accountability after economic shocks (with [Iasmin Goes](https://www.iasmingoes.com/)). Under review [PDF](https://osf.io/preprints/osf/kvwph_v4){: .btn--research}
 
 <span style="font-size:1.25em; font-weight:bold;"> Publications and Accepted </span>
 
